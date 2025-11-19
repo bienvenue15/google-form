@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers used by Analytics bars */
+.bar-bg { background-color: #ebe9f8; border-radius: 9999px; padding: 4px; }
+.bar { height: 12px; background: #7c3aed; border-radius: 9999px; }
